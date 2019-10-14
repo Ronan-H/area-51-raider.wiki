@@ -8,10 +8,25 @@
 ---
 
 ### Getting started
-To get started with the development of the game, the first thing I did was create a player sprite (square placeholder) and attach a script to allow movement using the arrow keys. To create fluid movement, using the arrow keys puts a force on the player's RigidBody2D component to push him around.
+To get started with the development of the game, the first thing I did was create a player sprite (square placeholder) and attach a script to allow movement using the arrow keys. To create fluid movement, using the arrow keys puts a force on the player's RigidBody2D component to push him around. I used [this](https://unity3d.com/pt/learn/tutorials/projects/2d-ufo-tutorial/controlling-player) official unity tutorial to help remind me how to do this.
 
 <div align="center"><img src="images/player-movement.PNG" width="350" /></div>
 
-The next thing I did was add a guard sprite (again, square placeholder, which I should have changed the colour of to distinguish from the player) and a script. I created a set of empty game objects to act as waypoints, which the guard could walk between. This is a common approach to AI in stealth games, and it allows the player to watch the way the guards move so they can plan a route around the map so they don't get seen.
+The next thing I did was add a guard sprite (again, square placeholder, which I should have changed the colour of to distinguish from the player) and a script. I created a set of empty game objects to act as waypoints, which the guard could walk between. This is a common approach to AI in stealth games, and it allows the player to watch the way the guards move so they can plan a route around the map so they don't get seen. I watched [this](https://www.youtube.com/watch?v=ZeeJLsEXjno) YouTube tutorial to help me achieve this.
 
 <div align="center"><img src="images/gurad-path-movement.PNG" width="350" /></div>
+
+After that, I wanted to add the guard's searchlight. After some research, I found out I would have to **draw the searchlight** and run the **collision detection** separately. Using LineRenderer, I was able to draw an **arc** given a specified guard FOV and search distance (radius of the arc). I looked at [this](https://docs.unity3d.com/ScriptReference/LineRenderer.SetPosition.html) documentation for LineRenderer and [this](https://gamedev.stackexchange.com/questions/128432/how-to-draw-an-arc-between-two-angles) stackexchange post to help me do this.
+
+<div align="center"><img src="images/yellow-arc.PNG" width="350" /></div>
+(This screenshot was taken before the arc was positioned where the guard is)
+
+
+Using [SerializeField] allowed me to adjust the guard's FOV/search distance on the fly as the game ran, which made testing significantly easier:
+
+<div align="center"><img src="images/searchlight-vars.PNG" width="350" /></div>
+
+Around this time, I received an asset pack from the game designer, so I replaced the placeholder assets with proper sprites:
+
+<div align="center"><img src="images/sprites-added.PNG" width="350" /></div>
+
