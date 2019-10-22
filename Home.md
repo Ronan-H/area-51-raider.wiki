@@ -33,3 +33,22 @@ Around this time, I received an asset pack from the game designer, so I replaced
 
 <div align="center"><img src="images/sprites-added.PNG" width="350" /></div>
 
+### Detecting the player using LineCast
+
+With the visual representation of the guard's searchlight finished, next I added the code that actually detects the player within the arc. An important part of this was making sure that the guard could not see the player if they're hidden, eg. behind a wall. To achieve this, I used LineCast. LineCast is similar to RayCast, except LineCast works on a fixed distance instead of a ray. This made more sense than using RayCast since the guards should only be able to see for a fixed distance ahead of them (the searchDist variable).
+
+Using LineCast, I used casts at regular intervals along the arc.
+
+(image)
+
+The more LineCasts that are used, the more accurate the collision detection would be, but having too many casts could degrade performance. I used [SerializeField] again to find an appropriate interval angle.
+
+Using LineCasts, the player can't be seen behind walls:
+
+(image)
+
+But can be seen if the guard's line of sight is clear:
+
+(image)
+
+The guard's searchlight turns red when the player is visible to him, which made testing/debugging very easy.
