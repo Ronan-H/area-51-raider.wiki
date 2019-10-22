@@ -39,16 +39,16 @@ With the visual representation of the guard's searchlight finished, next I added
 
 Using LineCast, I used casts at regular intervals along the arc.
 
-(image)
+<div align="center"><img src="images/linecast-test.PNG" width="200" /></div>
 
 The more LineCasts that are used, the more accurate the collision detection would be, but having too many casts could degrade performance. I used [SerializeField] again to find an appropriate interval angle.
 
 Using LineCasts, the player can't be seen behind walls:
 
-(image)
+<div align="center"><img src="images/wall-stops-line-trace.PNG" width="200" /></div>
 
 But can be seen if the guard's line of sight is clear:
 
-(image)
+<div align="center"><img src="images/guard-spots-player.PNG" width="200" /></div>
 
 The guard's searchlight turns red when the player is visible to him, which made testing/debugging very easy.
