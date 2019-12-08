@@ -61,14 +61,14 @@ Next, I added a script to the main camera so that it follows the player around a
 
 Now that the fundamentals of the game had been made, it was time to build the first level. I drew out a plan the level on paper:
 
-<div align="center"><img src="images/level-1-in-game.png" width="400" /></div>
+<div align="center"><img src="level-1-plan.jpg" width="400" /></div>
 
 After placing the guards, guard waypoints, and walls, I added a tilemap for the background. Unity allows you to quickly and easily draw out tilemaps from a tile palette. I watched [this](https://youtu.be/ryISV_nH8qw) tutorial to learn how to use tilemaps.
 
-<div align="center"><img src="images/tilemap.png" width="400" /></div>
+<div align="center"><img src="images/tilemap.PNG" width="400" /></div>
 
 To finish the first level, I needed an area the player can reach to progress to the next level. Since the player is attempting to enter the base in the first level, I decided it would be fitting for them to have to touch a barbed wire fence to get to the next level (as if they had to jump over it):
 
-<div align="center"><img src="images/next-level-barbed-wire.png" width="300" /></div>
+<div align="center"><img src="images/next-level-barbed-wire.PNG" width="300" /></div>
 
 This was just a case of using triggers, specifically **OnTriggerEnter2D()**, and also a repeating texture for the fence.
