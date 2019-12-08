@@ -93,6 +93,8 @@ I also realized that it can be very annoying if a guard turns 180 degrees to fac
 
 Building the remaining 4 levels was just a case of copying and pasting prefabs and placing them in the scene, for the most part. I did continue to create more gameplay mechanics as I went, though (as per the design document).
 
+In general, each level gets increasingly difficult. This may be from having more guards, faster guards, guards with a wider FOV or further search distance, etc. There are three versions of guards: green, blue, and red. In general, green guards are the easiest to avoid, blue are harder, and red guards navigate through waypoints randomly, which may make them more difficult to predict.
+
 ### Boxes
 
 Level 2 onwards features Metal Gear Solid-esque boxes that the player can climb into:
@@ -134,6 +136,8 @@ I created a SoundManager script to play sounds. This was all fairly easy, althou
 ### Winning the game
 
 When the player rescues the alien on level 5 and reaches the "secret exit" at the top of the level, they win the game. They haven't truly beaten the game though until they find the secret collectible item in each level.
+
+The player cannot lose the game, but if they get caught by a guard, the level restarts. I believe the game is already difficult enough without having the concept of "lives".
 
 ### Main menu, options overlay, and tutorial
 
