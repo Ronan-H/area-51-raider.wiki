@@ -117,7 +117,7 @@ The design document described two items that you can pick up from certain levels
 
 These allow you to move faster. I made a script for items that makes their hue change colour, and makes them get bigger and smaller, so the player knows it's an item that they can pick up. 
 
-There is also an invisibility cloak which makes the guards on dark levels (4 and 5) have reduced visibility (as if they can't see you as well), and also a collectible item which acts as the player's score.
+There is also an invisibility cloak which makes the guards on dark levels (4 and 5) have reduced visibility (as if they can't see you as well), and also a collectible item which acts as the player's **score**.
 
 ### Music and sound
 
@@ -131,3 +131,14 @@ The second is called [Audacity](https://www.audacityteam.org/), which is widely 
 
 I created a SoundManager script to play sounds. This was all fairly easy, although I did have some issues later on with having a SoundManager in every scene, so I had to check if one already existed in the scripts Start() method, and destroy it if there was, so that you don't get a tonne of overlapping music tracks every time the scene changes.
 
+### Winning the game
+
+When the player rescues the alien on level 5 and reaches the "secret exit" at the top of the level, they win the game. They haven't truly beaten the game though until they find the secret collectible item in each level.
+
+### Main menu, options overlay, and tutorial
+
+I then added a main menu to the game. This consists of three buttons: Play, Tutorial, and Quit. I watched [this](https://youtu.be/zc8ac_qUXQY) tutorial to do this, but I already had a good idea of what I was doing from the labs. Play brings you to level 1, quit just exits the application, and tutorial shows the player how to play the game. To make the tutorial, I made a list of game objects, each of which has some text, and accompanying sprites/prefabs. These are shown/hidden by a script as the player clicks through the tutorial. For example, one "page" of the tutorial describes how to use the boxes in the game, along with a box and player sprite:
+
+<div align="center"><img src="images/tutorial.PNG" width="500" /></div>
+
+This ten page tutorial should be enough to teach players how to play the game.
