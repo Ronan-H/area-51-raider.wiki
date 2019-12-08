@@ -142,3 +142,9 @@ I then added a main menu to the game. This consists of three buttons: Play, Tuto
 <div align="center"><img src="images/tutorial.PNG" width="500" /></div>
 
 This ten page tutorial should be enough to teach players how to play the game.
+
+I also added separate mute buttons for the sound effects and music:
+
+<div align="center"><img src="images/mute-buttons.PNG" width="500" /></div>
+
+These are present on the screen throughout the whole game (except for the splash screen), so the player can enable/disable sound effects or music at any point.
