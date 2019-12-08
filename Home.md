@@ -123,11 +123,11 @@ There is also an invisibility cloak which makes the guards on dark levels (4 and
 
 Music and sound effects weren't too difficult to add to the game, although I did have to make my own sound effects. To do this, I used two free tools. The first is called [sfxr](http://www.drpetter.se/project_sfxr.html), and allows you to quickly and easily create 8 bit sound effects:
 
-<div align="center"><img src="images/sfxr.PNG" width="300" /></div>
+<div align="center"><img src="images/sfxr.PNG" width="500" /></div>
 
 The second is called [Audacity](https://www.audacityteam.org/), which is widely used open source audio software. I used this to manipulate a sound I produced in sfxr, to sound like a siren going off:
 
-<div align="center"><img src="images/audacity.PNG" width="300" /></div>
+<div align="center"><img src="images/audacity.PNG" width="500" /></div>
 
 I created a SoundManager script to play sounds. This was all fairly easy, although I did have some issues later on with having a SoundManager in every scene, so I had to check if one already existed in the scripts Start() method, and destroy it if there was, so that you don't get a tonne of overlapping music tracks every time the scene changes.
 
