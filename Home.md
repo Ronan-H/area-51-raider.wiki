@@ -108,3 +108,13 @@ The way I got this to work was to use triggers and BoxCollider2 for collision de
 I faced a few issues with implementing this behavior. The main issue was that if a player held space, they would rapidly enter and exit the box they were touching. To prevent this, I make sure that the player first lets go of space before pressing again to enter a box, and the same for exiting a box.
 
 Amusingly, the player can go straight from one box to another if they're in a box and are touching another box.
+
+### Items
+
+The design document described two items that you can pick up from certain levels, which give you certain benefits. One of these is the running shoes:
+
+<div align="center"><img src="images/yeezys.PNG" width="200" /></div>
+
+These allow you to move faster. I made a script for items that makes their hue change colour, and makes them get bigger and smaller, so the player knows it's an item that they can pick up. 
+
+There is also an invisibility cloak which makes the guards on dark levels (4 and 5) have reduced visibility (as if they can't see you as well), and also a collectible item which acts as the player's score.
