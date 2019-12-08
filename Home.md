@@ -88,3 +88,23 @@ I added some code to the **GuardMovement** script that makes the guards chase th
 I also realized that it can be very annoying if a guard turns 180 degrees to face a new waypoint, because they may instantly spot the player without the player having any chance to avoid this. To combat this, I made guards rotate slowly instead of instantly snapping to a new angle, and reduced their searchlight distance as they turn:
 
 <div align="center"><img src="images/searchlight-turn-shrink.png" width="200" /></div>
+
+### Building more levels
+
+Building the remaining 4 levels was just a case of copying and pasting prefabs and placing them in the scene, for the most part. I did continue to create more gameplay mechanics as I went, though (as per the design document).
+
+### Boxes
+
+Level 2 onwards features Metal Gear Solid-esque boxes that the player can climb into:
+
+<div align="center"><img src="images/boxes.PNG" width="200" /></div>
+
+When the player is inside a box, and not moving, the guards don't know the player's there:
+
+<div align="center"><img src="images/player-in-box.PNG" width="200" /></div>
+
+The way I got this to work was to use triggers and BoxCollider2 for collision detection, change the player's sprite to a box when they "enter" a box and destroy the box gameobject, and reverse this when they leave the box.
+
+I faced a few issues with implementing this behavior. The main issue was that if a player held space, they would rapidly enter and exit the box they were touching. To prevent this, I make sure that the player first lets go of space before pressing again to enter a box, and the same for exiting a box.
+
+Amusingly, the player can go straight from one box to another if they're in a box and are touching another box.
