@@ -63,7 +63,11 @@ Now that the fundamentals of the game had been made, it was time to build the fi
 
 <div align="center"><img src="images/level-1-plan.jpg" width="400" /></div>
 
-After placing the guards, guard waypoints, and walls, I added a tilemap for the background. Unity allows you to quickly and easily draw out tilemaps from a tile palette. I watched [this](https://youtu.be/ryISV_nH8qw) tutorial to learn how to use tilemaps.
+Which then looked like this when I placed everything in Unity:
+
+<div align="center"><img src="images/level-1-in-game.png" width="400" /></div>
+
+After that, I added a tilemap for the background. Unity allows you to quickly and easily draw out tilemaps from a tile palette. I watched [this](https://youtu.be/ryISV_nH8qw) tutorial to learn how to use tilemaps.
 
 <div align="center"><img src="images/tilemap.PNG" width="200" /></div>
 
@@ -72,3 +76,15 @@ To finish the first level, I needed an area the player can reach to progress to 
 <div align="center"><img src="images/next-level-barbed-wire.PNG" width="200" /></div>
 
 This was just a case of using triggers, specifically **OnTriggerEnter2D()**, and also a repeating texture for the fence.
+
+### Splash screen
+
+I then added a splash screen to the game. This was just a scene with a background canvas image, and some TextMeshPro text that fades in and out.
+
+### Guard chasing
+
+I added some code to the **GuardMovement** script that makes the guards chase the player when the player has been spotted. For this I just used **Vector2.MoveTowards()**. 
+
+I also realized that it can be very annoying if a guard turns 180 degrees to face a new waypoint, because they may instantly spot the player without the player having any chance to avoid this. To combat this, I made guards rotate slowly instead of instantly snapping to a new angle, and reduced their searchlight distance as they turn:
+
+<div align="center"><img src="images/searchlight-turn-shrink.png" width="200" /></div>
