@@ -111,7 +111,7 @@ I faced a few issues with implementing this behavior. The main issue was that if
 
 Amusingly, the player can go straight from one box to another if they're in a box and are touching another box.
 
-Another thing I realised after implementing boxes is that they actually block the guard's line of sight, even if the player is not in them. This made me realize that other items in the game may be used to obstruct a guard's view from the player.
+Another thing I realised after implementing boxes is that they actually block the guard's line of sight, even if the player is not in them. This made me realise that other items in the game may be used to obstruct a guard's view of the player.
 
 ### Items
 
