@@ -105,11 +105,13 @@ When the player is inside a box, and not moving, the guards don't know the playe
 
 <div align="center"><img src="images/player-in-box.PNG" width="200" /></div>
 
-The way I got this to work was to use triggers and BoxCollider2 for collision detection, change the player's sprite to a box when they "enter" a box and destroy the box gameobject, and reverse this when they leave the box.
+The way I got this to work was to use triggers and **BoxCollider2D** for collision detection, change the player's sprite to a box when they "enter" a box and destroy the box gameobject, and reverse this when they leave the box.
 
 I faced a few issues with implementing this behavior. The main issue was that if a player held space, they would rapidly enter and exit the box they were touching. To prevent this, I make sure that the player first lets go of space before pressing again to enter a box, and the same for exiting a box.
 
 Amusingly, the player can go straight from one box to another if they're in a box and are touching another box.
+
+Another thing I realized after implementing boxes is that they actually block the guard's sight, even if the player is not in them. This made me realize that other items in the game may be used to obstruct a guard's view from the player.
 
 ### Items
 
