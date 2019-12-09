@@ -154,3 +154,17 @@ I also added separate mute buttons for the sound effects and music:
 <div align="center"><img src="images/mute-buttons.PNG" width="100" /></div>
 
 These are present on the screen throughout the whole game (except for the splash screen), so the player can enable/disable sound effects or music at any point.
+
+### Testing
+
+No test plan was provided by the designer for the game. Here is a brief test plan that I came up with to test some of the functionality of the game:
+
+Description | Procedure | Expected result | Actual result
+------------|-----------|-----------------|--------------
+Player movement | Press up/down/left/right on the arrow keys in turn | Player moves in the corresponding direction | Matches expected
+Guards spotting player | Move player into a guard's searchlight (player must not be obscured by an object) | All guard searchlights turn red, all guards chase player | Matches expected
+Walls hide player from guards | Move player behind a wall, allow guard's searchlight to intersect the player | Guard does not spot the player behind the wall | Matches expected
+Picking up items | Move the player into an item | Item disappears, ba-ding sound effect plays, score increments for scoring item | Matches expected
+Next level trigger | Move player on into next level trigger | Next level loads | Matches expected
+Player enters box | Move player on top of a box, press space | Player sprite replaced with box sprite, box destroyed, player movement is noticeably slower | Matches expected
+Player exits box | With the player inside a box, press space | Player sprite reset, box spawned where player is, player's movement speed restored | Matches expected
