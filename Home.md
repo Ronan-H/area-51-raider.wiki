@@ -85,7 +85,7 @@ I then added a splash screen to the game. This was just a scene with a backgroun
 
 I added some code to the **GuardMovement** script that makes the guards chase the player when the player has been spotted. For this I just used **Vector2.MoveTowards()**. 
 
-I also realized that it can be very annoying if a guard turns 180 degrees to face a new waypoint, because they may instantly spot the player without the player having any chance to avoid this. To combat this, I made guards rotate slowly instead of instantly snapping to a new angle, and reduced their searchlight distance as they turn:
+I also realised that it can be very annoying if a guard turns 180 degrees to face a new waypoint, because they may instantly spot the player without the player having any chance to avoid this. To combat this, I made guards rotate slowly instead of instantly snapping to a new angle, and reduced their searchlight distance as they turn:
 
 <div align="center"><img src="images/searchlight-turn-shrink.png" width="200" /></div>
 
@@ -111,7 +111,7 @@ I faced a few issues with implementing this behavior. The main issue was that if
 
 Amusingly, the player can go straight from one box to another if they're in a box and are touching another box.
 
-Another thing I realized after implementing boxes is that they actually block the guard's sight, even if the player is not in them. This made me realize that other items in the game may be used to obstruct a guard's view from the player.
+Another thing I realised after implementing boxes is that they actually block the guard's line of sight, even if the player is not in them. This made me realize that other items in the game may be used to obstruct a guard's view from the player.
 
 ### Items
 
