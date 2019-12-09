@@ -165,6 +165,6 @@ Player movement | Press up/down/left/right on the arrow keys in turn | Player mo
 Guards spotting player | Move player into a guard's searchlight (player must not be obscured by an object) | All guard searchlights turn red, all guards chase player | Matches expected
 Walls hide player from guards | Move player behind a wall, allow guard's searchlight to intersect the player | Guard does not spot the player behind the wall | Matches expected
 Picking up items | Move the player into an item | Item disappears, ba-ding sound effect plays, score increments for scoring item | Matches expected
-Next level trigger | Move player into a next level trigger | Next level loads | Matches expected
+Next level trigger | Move player into a next level trigger | Scene changes to next level | Matches expected
 Player enters box | Move player on top of a box, press space | Player sprite replaced with box sprite, box destroyed, player movement is noticeably slower | Matches expected
 Player exits box | With the player inside a box, press space | Player sprite reset, box spawned where player is, player's movement speed restored | Matches expected
