@@ -59,7 +59,7 @@ Next, I added a script to the main camera so that it follows the player around a
 
 ### Building the first level
 
-Now that the fundamentals of the game had been made, it was time to build the first level. I drew out a plan the level on paper:
+Now that the fundamentals of the game had been made, it was time to build the first level. I drew out a plan for the level on paper:
 
 <div align="center"><img src="images/level-1-plan.jpg" width="400" /></div>
 
