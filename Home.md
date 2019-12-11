@@ -1,9 +1,25 @@
-# Area 51 Raider Wiki
+# Developer Diary
 
-### Pages
-* **Home** *(this page)*: Overall diary of the game's creation
+## Table of contents:
+ * [Player movement](#player-movement)
+ * [Guard movement patterns](#guard-movement-patterns)
+ * [Drawing a searchlight](#drawing-a-searchlight)
+ * [Using proper sprites](#using-proper-sprites)
+ * [Detecting the player using LineCast](#detecting-the-player-using-linecast)
+ * [Following camera](#following-camera)
+ * [Building the first level](#building-the-first-level)
+ * [Splash screen](#splash-screen)
+ * [Guard chasing](#guard-chasing)
+ * [Building more levels](#building-more-levels)
+ * [Boxes](#boxes)
+ * [Items](#items)
+ * [Music and sound](#music-and-sound)
+ * [Winning the game](#winning-the-game)
+ * [Main menu, options overlay, and tutorial](#main-menu-options-overlay-and-tutorial)
+ * [Testing](#testing)
 
----
+Process finished with exit code 0
+
 
 ### Player movement
 To get started with the development of the game, the first thing I did was create a player sprite (square placeholder) and attach a script to allow movement using the arrow keys. To create fluid movement, using the arrow keys puts a force on the player's RigidBody2D component to push him around. I used [this](https://unity3d.com/pt/learn/tutorials/projects/2d-ufo-tutorial/controlling-player) official unity tutorial to help remind me how to do this.
