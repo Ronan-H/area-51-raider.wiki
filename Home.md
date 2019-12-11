@@ -1,6 +1,12 @@
-# Developer Diary
+# Area 51 Raider Wiki
+* **Home** *(this page)*: Overall diary of the game's creation
+* **Developer Designer Communications:** Log of communications between me and the game designer
 
-## Table of contents:
+---
+
+## Developer Diary
+
+### Table of contents:
  * [Player movement](#player-movement)
  * [Guard movement patterns](#guard-movement-patterns)
  * [Drawing a searchlight](#drawing-a-searchlight)
