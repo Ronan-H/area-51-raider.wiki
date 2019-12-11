@@ -18,9 +18,6 @@
  * [Main menu, options overlay, and tutorial](#main-menu-options-overlay-and-tutorial)
  * [Testing](#testing)
 
-Process finished with exit code 0
-
-
 ### Player movement
 To get started with the development of the game, the first thing I did was create a player sprite (square placeholder) and attach a script to allow movement using the arrow keys. To create fluid movement, using the arrow keys puts a force on the player's RigidBody2D component to push him around. I used [this](https://unity3d.com/pt/learn/tutorials/projects/2d-ufo-tutorial/controlling-player) official unity tutorial to help remind me how to do this.
 
