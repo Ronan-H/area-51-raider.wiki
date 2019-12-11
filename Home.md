@@ -1,4 +1,3 @@
-# Area 51 Raider Wiki
 * **Home** *(this page)*: Overall diary of the game's creation
 * **Developer Designer Communications:** Log of communications between me and the game designer
 
